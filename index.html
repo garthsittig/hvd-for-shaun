@@ -1,0 +1,700 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>For Shaun — High Valley Developmental</title>
+<meta name="description" content="A note from Garth to Shaun: the things I want to knock out for High Valley Developmental.">
+<meta name="theme-color" content="#1f3a30">
+<meta property="og:title" content="For Shaun — High Valley Developmental">
+<meta property="og:description" content="Hey bro, here are the things I want to do for you.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --forest:#1f3a30; --forest-2:#2b4d40; --slate:#33413c; --ink:#1d2622; --muted:#5d6a64;
+  --cream:#faf5ec; --cream-2:#f3ebdd; --card:#fffdf9; --line:#e6dccb;
+  --terra:#c8643c; --terra-d:#a94f2c; --amber:#e3a23a; --amber-soft:#fbeed3;
+  --sage:#dfe9df; --green:#2f7d57; --blue:#1f7ae0;
+  --serif:"Fraunces",Georgia,serif; --sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  --shadow:0 18px 50px -20px rgba(31,58,48,.35), 0 4px 14px -6px rgba(31,58,48,.15);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--sans);color:var(--ink);background:var(--cream);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%}
+a{color:var(--terra-d)}
+h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-height:1.12;margin:0}
+.wrap{width:min(1080px,100% - 36px);margin:0 auto}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--terra-d)}
+.eyebrow::before{content:"";width:22px;height:2px;background:var(--terra);border-radius:2px}
+
+/* HERO */
+.hero{position:relative;background:radial-gradient(120% 90% at 85% -10%,#34594a 0%,var(--forest) 45%,#172c24 100%);color:#f7f1e6;padding:34px 0 64px;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto -20% -120px -20%;height:220px;background:var(--cream);border-radius:50% 50% 0 0 / 100% 100% 0 0}
+.topbar{display:flex;justify-content:space-between;align-items:center;font-size:13px;color:#cfd9d1;margin-bottom:44px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:#f7f1e6;letter-spacing:.02em}
+.mark{width:34px;height:34px;border-radius:10px;background:linear-gradient(145deg,var(--amber),var(--terra));display:grid;place-items:center;color:#fff;font-family:var(--serif);font-weight:600;font-size:15px;box-shadow:0 6px 16px -6px rgba(0,0,0,.5)}
+.hero .eyebrow{color:#f0c27a}
+.hero .eyebrow::before{background:#f0c27a}
+.hero h1{font-size:clamp(40px,11vw,76px);margin:14px 0 18px;font-weight:400}
+.hero h1 em{font-style:italic;color:#f3c98a}
+.hero p.lead{font-size:clamp(17px,4.4vw,21px);line-height:1.55;color:#e6ece6;max-width:640px;margin:0 0 28px}
+.hero-sign{font-family:var(--serif);font-style:italic;color:#f3c98a;font-size:20px}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin:30px 0 6px}
+.chip{display:inline-flex;align-items:center;gap:8px;padding:10px 14px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);font-weight:600;font-size:14px;backdrop-filter:blur(6px)}
+.chip b{color:#f3c98a}
+.adv{position:relative;z-index:2;margin-top:34px;background:var(--card);color:var(--ink);border-radius:22px;padding:22px 20px;box-shadow:var(--shadow);border:1px solid var(--line)}
+.adv h3{font-size:20px;margin-bottom:6px}
+.adv p{margin:0 0 14px;color:var(--muted);font-size:15px}
+.adv-grid{display:grid;grid-template-columns:1fr;gap:10px}
+.adv-item{display:flex;gap:12px;align-items:flex-start;padding:12px 14px;border-radius:14px;background:var(--cream)}
+.adv-item .ic{flex:none;width:30px;height:30px;border-radius:9px;background:var(--forest);color:#f3c98a;display:grid;place-items:center;font-size:15px}
+.adv-item strong{display:block;font-size:15px}
+.adv-item span{font-size:13.5px;color:var(--muted)}
+.toc{display:flex;gap:8px;overflow-x:auto;padding:22px 0 4px;scrollbar-width:none;position:relative;z-index:2}
+.toc::-webkit-scrollbar{display:none}
+.toc a{flex:none;text-decoration:none;font-size:13px;font-weight:600;color:var(--forest);background:#fff;border:1px solid var(--line);padding:8px 13px;border-radius:999px}
+
+/* SECTIONS */
+section.block{padding:58px 0 10px}
+.sec-head{max-width:720px;margin-bottom:26px}
+.sec-num{font-family:var(--serif);font-style:italic;color:var(--terra);font-size:18px}
+.sec-head h2{font-size:clamp(30px,7.5vw,46px);margin:6px 0 12px}
+.sec-head p{margin:0;color:var(--slate);font-size:17px}
+.grid2{display:grid;grid-template-columns:1fr;gap:26px;align-items:start}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 20px;box-shadow:0 10px 30px -22px rgba(31,58,48,.35)}
+.panel h3{font-size:21px;margin-bottom:10px}
+.panel p{margin:0 0 12px;color:var(--slate)}
+.issue{display:flex;gap:12px;padding:12px 0;border-top:1px dashed var(--line)}
+.issue:first-of-type{border-top:0}
+.issue .x{flex:none;width:26px;height:26px;border-radius:50%;background:#f6e1d8;color:var(--terra-d);display:grid;place-items:center;font-weight:800;font-size:13px}
+.issue.good .x{background:var(--sage);color:var(--green)}
+.issue div{font-size:15px;color:var(--slate)}
+.issue strong{color:var(--ink)}
+.bad{color:#b23b2a;font-weight:700;text-decoration:line-through;text-decoration-thickness:1.5px}
+.good-txt{color:var(--green);font-weight:700}
+.note{background:var(--amber-soft);border-left:4px solid var(--amber);border-radius:12px;padding:13px 15px;font-size:14.5px;color:#5a4520;margin-top:14px}
+.tag-sugg{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:var(--amber-soft);color:#8a5a12;border:1px solid #efd6a4;padding:5px 10px;border-radius:999px;margin-bottom:12px}
+
+/* PHONE */
+.phone-stage{display:flex;flex-direction:column;align-items:center;gap:14px}
+.phone{position:relative;width:min(340px,100%);aspect-ratio:9/18.6;background:#0d0f0e;border-radius:48px;padding:11px;box-shadow:0 30px 60px -25px rgba(15,25,20,.65), inset 0 0 0 2px #3a3f3c, inset 0 0 0 5px #111;flex:none}
+.screen{position:relative;height:100%;border-radius:38px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.island{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:92px;height:26px;background:#0d0f0e;border-radius:20px;z-index:5}
+.statusbar{display:flex;justify-content:space-between;align-items:center;padding:14px 24px 6px;font-size:12.5px;font-weight:700;color:#111;flex:none}
+.statusbar .r{display:flex;gap:5px;align-items:center}
+.statusbar svg{display:block}
+.homebar{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:110px;height:4.5px;border-radius:4px;background:#111;opacity:.85;z-index:6}
+.phone-cap{font-size:13px;color:var(--muted);text-align:center}
+
+/* APPLY APP */
+.app{flex:1;overflow-y:auto;background:linear-gradient(180deg,#fbf7ef 0%,#fff 40%);padding:4px 16px 26px;-webkit-overflow-scrolling:touch}
+.app-head{display:flex;align-items:center;gap:9px;padding:6px 0 10px;border-bottom:1px solid #eee4d4;margin-bottom:12px}
+.app-head .mark{width:30px;height:30px;font-size:13px;border-radius:9px}
+.app-head b{font-family:var(--serif);font-size:15px;display:block;line-height:1.1}
+.app-head small{color:var(--muted);font-size:10.5px}
+.app h4{font-family:var(--serif);font-size:21px;margin:4px 0 4px;font-weight:600;line-height:1.15}
+.app .sub{font-size:12px;color:var(--muted);margin:0 0 10px}
+.perks{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:12px}
+.perks span{font-size:10.5px;font-weight:700;background:var(--forest);color:#f7f1e6;padding:4px 8px;border-radius:999px}
+.perks span.a{background:var(--terra)}
+.fld{margin-bottom:10px}
+.fld label{display:block;font-size:11.5px;font-weight:700;color:var(--slate);margin-bottom:4px}
+.fld input[type=text],.fld input[type=tel],.fld input[type=date]{width:100%;font:inherit;font-size:16px;padding:10px 11px;border-radius:11px;border:1.5px solid #e3d9c8;background:#fff;color:var(--ink);outline:none}
+.fld input:focus{border-color:var(--forest)}
+.seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.seg.three{grid-template-columns:1fr 1fr 1fr}
+.seg button{font:inherit;font-size:12.5px;font-weight:600;padding:9px 4px;border-radius:11px;border:1.5px solid #e3d9c8;background:#fff;color:var(--slate);cursor:pointer}
+.seg button.on{background:var(--forest);border-color:var(--forest);color:#fff}
+.btn{font:inherit;font-weight:700;border:0;border-radius:13px;padding:13px 16px;cursor:pointer;transition:transform .12s ease, box-shadow .12s ease}
+.btn:active{transform:scale(.98)}
+.btn-primary{width:100%;background:var(--terra);color:#fff;font-size:15px;box-shadow:0 10px 20px -10px rgba(200,100,60,.8)}
+.btn-ghost{width:100%;background:#fff;color:var(--forest);border:1.5px dashed #b9c7bd;font-size:13px;margin-bottom:12px;padding:10px}
+.fine{font-size:10.5px;color:var(--muted);text-align:center;margin:8px 0 0}
+.err{display:none;color:#b23b2a;font-size:12px;font-weight:600;margin:0 0 8px}
+.success{display:none;text-align:center;padding:18px 4px 4px}
+.success .chk{width:62px;height:62px;border-radius:50%;background:var(--sage);color:var(--green);display:grid;place-items:center;margin:6px auto 12px;font-size:30px;animation:pop .45s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{from{transform:scale(.3);opacity:0}to{transform:scale(1);opacity:1}}
+.success h4{font-size:22px}
+.success p{font-size:13px;color:var(--slate);margin:6px 0 14px}
+.mini-alert{ text-align:left;background:#f4f6f5;border-radius:14px;padding:10px 12px;margin-bottom:12px}
+.mini-alert small{font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.mini-alert div{font-size:12.5px;margin-top:3px}
+.linkbtn{background:none;border:0;color:var(--terra-d);font:inherit;font-size:13px;font-weight:700;cursor:pointer;text-decoration:underline}
+
+/* ALERT CARDS (outside phone) */
+.alerts{display:grid;gap:14px;margin-top:18px}
+.alert-card{border-radius:18px;border:1px solid var(--line);background:#fff;overflow:hidden;transition:opacity .4s, transform .4s}
+.alerts.idle .alert-card{opacity:.55}
+.alert-card .hd{display:flex;align-items:center;gap:10px;padding:11px 14px;background:var(--cream-2);font-size:13px;font-weight:700;color:var(--slate)}
+.alert-card .hd .dot{width:9px;height:9px;border-radius:50%;background:#c9bfae}
+.alerts.live .alert-card .hd .dot{background:#34c759;box-shadow:0 0 0 4px rgba(52,199,89,.18)}
+.alert-card .bd{padding:13px 14px;font-size:14.5px;color:var(--slate)}
+.sms-bubble{display:inline-block;background:#e9e9eb;color:#111;border-radius:18px;padding:9px 13px;font-size:14px;line-height:1.4;max-width:95%}
+.mail-subj{font-weight:700;color:var(--ink);margin-bottom:6px}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;font-size:14px}
+.kv dt{color:var(--muted)}
+.kv dd{margin:0;font-weight:600;color:var(--ink)}
+.placeholder{color:#9a9387;font-style:italic}
+
+/* MESSAGES */
+.msgs{flex:1;display:flex;flex-direction:column;background:#fff;min-height:0}
+.msg-head{flex:none;text-align:center;padding:4px 0 8px;border-bottom:1px solid #ececec;position:relative}
+.msg-head .back{position:absolute;left:12px;top:8px;color:var(--blue);font-size:22px;line-height:1}
+.avatar{width:42px;height:42px;border-radius:50%;margin:0 auto 3px;background:linear-gradient(145deg,#3b6654,var(--forest));color:#f3c98a;display:grid;place-items:center;font-family:var(--serif);font-weight:600;font-size:15px}
+.msg-head b{font-size:11.5px;font-weight:600}
+.thread{flex:1;overflow-y:auto;padding:10px 12px 14px;display:flex;flex-direction:column;gap:6px}
+.ts{text-align:center;font-size:10.5px;color:#8e8e93;margin:6px 0 2px}
+.ts b{font-weight:700}
+.callrow{align-self:center;display:flex;align-items:center;gap:8px;background:#f2f2f7;border-radius:14px;padding:8px 12px;font-size:12px;color:#3a3a3c;max-width:90%}
+.callrow .ci{width:26px;height:26px;border-radius:50%;background:#ff3b30;color:#fff;display:grid;place-items:center;font-size:13px}
+.bub{max-width:80%;padding:8px 12px;border-radius:18px;font-size:13.5px;line-height:1.38;animation:rise .35s ease both;word-wrap:break-word}
+.bub.me{align-self:flex-end;background:#0b84ff;color:#fff;border-bottom-right-radius:5px}
+.bub.them{align-self:flex-start;background:#e9e9eb;color:#000;border-bottom-left-radius:5px}
+.bub a{color:inherit;text-decoration:underline;font-weight:600}
+.bub.them a{color:#0b57d0}
+@keyframes rise{from{opacity:0;transform:translateY(8px) scale(.97)}to{opacity:1;transform:none}}
+.typing{align-self:flex-start;background:#e9e9eb;border-radius:18px;padding:10px 13px;display:flex;gap:4px}
+.typing i{width:7px;height:7px;border-radius:50%;background:#9a9aa0;animation:blink 1.1s infinite}
+.typing i:nth-child(2){animation-delay:.18s}.typing i:nth-child(3){animation-delay:.36s}
+@keyframes blink{0%,80%,100%{opacity:.3}40%{opacity:1}}
+.delivered{align-self:flex-end;font-size:10px;color:#8e8e93;margin-top:-3px;padding-right:4px}
+.empty-thread{margin:auto;text-align:center;color:#8e8e93;font-size:13px;padding:20px}
+.composer{flex:none;display:flex;align-items:center;gap:8px;padding:8px 12px 22px;border-top:1px solid #f0f0f0}
+.composer .plus{width:28px;height:28px;border-radius:50%;background:#e9e9eb;color:#6e6e73;display:grid;place-items:center;font-size:18px}
+.composer .box{flex:1;border:1px solid #d1d1d6;border-radius:18px;padding:6px 12px;font-size:13px;color:#b0b0b5}
+.demo-btns{display:grid;gap:10px;width:min(340px,100%)}
+.demo-btns .btn{background:var(--forest);color:#f7f1e6;font-size:14.5px;display:flex;align-items:center;justify-content:center;gap:8px}
+.demo-btns .btn.alt{background:#fff;color:var(--forest);border:1.5px solid var(--forest)}
+.demo-btns .btn.on{box-shadow:0 0 0 3px rgba(227,162,58,.55)}
+
+/* POST */
+.post-card{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 10px 30px -22px rgba(31,58,48,.35)}
+.post-top{display:flex;align-items:center;gap:10px;padding:14px 16px 8px}
+.post-top .avatar{margin:0;width:40px;height:40px}
+.post-top b{display:block;font-size:14.5px}
+.post-top small{color:var(--muted);font-size:12px}
+.post-body{padding:4px 16px 14px;white-space:pre-wrap;font-size:15px;line-height:1.55;color:#1c1e21}
+.post-body .lnk{color:#1877f2}
+.post-actions{display:flex;gap:10px;align-items:center;padding:12px 16px;border-top:1px solid var(--line);background:var(--cream)}
+.copy{background:var(--terra);color:#fff;font-size:14px;padding:11px 16px}
+.copied{font-size:13px;font-weight:700;color:var(--green);opacity:0;transition:opacity .25s}
+.copied.show{opacity:1}
+.beats{list-style:none;padding:0;margin:14px 0 0;counter-reset:b;display:grid;gap:10px}
+.beats li{counter-increment:b;display:flex;gap:12px;padding:13px 14px;border-radius:14px;background:var(--cream);border:1px solid var(--line)}
+.beats li::before{content:counter(b);flex:none;width:30px;height:30px;border-radius:50%;background:var(--forest);color:#f3c98a;display:grid;place-items:center;font-family:var(--serif);font-weight:600}
+.beats strong{display:block;font-size:15px}
+.beats span{font-size:14px;color:var(--slate)}
+.beats em{font-style:normal;color:var(--terra-d);font-weight:700;font-size:12.5px;display:block;margin-top:2px}
+
+/* CHANNELS */
+.channels{display:grid;grid-template-columns:1fr;gap:14px}
+.ch{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:8px;position:relative}
+.ch .n{position:absolute;top:16px;right:16px;font-family:var(--serif);font-style:italic;color:#c9b99f;font-size:20px}
+.ch h3{font-size:20px;padding-right:30px}
+.ch p{margin:0;color:var(--slate);font-size:14.5px;flex:1}
+.ch .links{display:flex;flex-wrap:wrap;gap:8px;margin-top:4px}
+.ch .links a{font-size:13px;font-weight:700;text-decoration:none;color:var(--forest);background:var(--sage);padding:7px 11px;border-radius:999px}
+.ch .links a.ext::after{content:" ↗";font-weight:400}
+.callout{margin-top:22px;background:var(--forest);color:#f7f1e6;border-radius:22px;padding:24px 22px;display:flex;gap:16px;align-items:flex-start}
+.callout .ic{flex:none;width:42px;height:42px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:20px}
+.callout p{margin:0;font-family:var(--serif);font-size:clamp(19px,4.8vw,24px);line-height:1.35}
+
+/* BEFORE / AFTER */
+.toggle{display:inline-grid;grid-template-columns:1fr 1fr;background:var(--cream-2);border:1px solid var(--line);border-radius:999px;padding:4px;position:relative;margin-bottom:18px}
+.toggle button{position:relative;z-index:2;font:inherit;font-weight:700;font-size:14px;border:0;background:none;padding:10px 18px;border-radius:999px;color:var(--slate);cursor:pointer;transition:color .25s}
+.toggle button.on{color:#fff}
+.toggle .pill{position:absolute;top:4px;bottom:4px;left:4px;width:calc(50% - 4px);border-radius:999px;background:var(--forest);transition:transform .3s cubic-bezier(.3,1.2,.4,1)}
+.toggle.after .pill{transform:translateX(100%)}
+.ba{display:grid;grid-template-columns:1fr;gap:18px}
+.site{border-radius:20px;overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--shadow)}
+.sitebar{display:flex;align-items:center;gap:6px;padding:9px 12px;background:#ece7de;border-bottom:1px solid #ddd5c7}
+.sitebar i{width:9px;height:9px;border-radius:50%;background:#c7bfb1}
+.sitebar .url{flex:1;margin-left:6px;background:#fff;border-radius:7px;font-size:11.5px;color:#6b6b6b;padding:4px 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.site-label{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.site-label.before{background:#f6e1d8;color:#9c3f24}
+.site-label.after{background:var(--sage);color:#245f42}
+.mock{padding:0 0 16px;min-height:420px}
+.mock .nav{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;font-size:11px}
+.mock .nav b{font-family:var(--serif);font-size:15px}
+.mock .nav span{color:#888;font-size:10px}
+.m-before .hero-m{background:#d9dde3;color:#3b4250;padding:26px 16px;text-align:center}
+.m-before .hero-m h4{font-family:Georgia,serif;font-weight:400;font-size:20px;margin:0 0 6px}
+.m-before .hero-m p{font-size:11.5px;margin:0}
+.m-before .body-m{padding:14px 16px;font-family:Arial,sans-serif;font-size:12.5px;color:#444;line-height:1.5}
+.flag{background:#fff1ec;border:1px solid #f1c3b3;border-radius:8px;padding:2px 5px;color:#a43a22;font-weight:700}
+.m-after .hero-m{background:linear-gradient(150deg,#2b4d40,var(--forest));color:#f7f1e6;padding:26px 18px 24px}
+.m-after .hero-m small{color:#f3c98a;font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:10px}
+.m-after .hero-m h4{font-family:var(--serif);font-weight:500;font-size:24px;margin:6px 0 8px;line-height:1.12}
+.m-after .hero-m p{font-size:12.5px;margin:0 0 14px;color:#e3eae4}
+.m-after .cta-row{display:flex;gap:8px;flex-wrap:wrap}
+.m-after .cta-row a,.m-after .cta-row span{font-size:12px;font-weight:700;padding:9px 12px;border-radius:10px;text-decoration:none}
+.m-after .call{background:#fff;color:var(--forest)}
+.m-after .apply{background:var(--terra);color:#fff}
+.m-after .body-m{padding:14px 16px;font-size:12.5px;color:var(--slate);line-height:1.5}
+.m-after .stars{color:var(--amber);letter-spacing:1px}
+
+.pillars{display:grid;grid-template-columns:1fr;gap:14px;margin:0 0 26px}
+.pillar{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:22px 20px;position:relative;overflow:hidden}
+.pillar::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:linear-gradient(180deg,var(--amber),var(--terra))}
+.pillar .pk{font-size:11.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--terra-d)}
+.pillar h3{font-size:24px;margin:4px 0 8px}
+.pillar p{margin:0 0 10px;color:var(--slate);font-size:15px}
+.pillar ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
+.pillar li{display:flex;gap:9px;font-size:14.5px;color:var(--slate)}
+.pillar li::before{content:"✓";flex:none;width:20px;height:20px;border-radius:50%;background:var(--sage);color:var(--green);display:grid;place-items:center;font-size:11px;font-weight:800;margin-top:2px}
+@media (min-width:760px){.pillars{grid-template-columns:1fr 1fr}}
+.fixes{margin-top:22px;display:grid;gap:12px}
+.fix{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.fix h4{margin:0 0 10px;font-size:16px;font-family:var(--sans);font-weight:700}
+.fix .row{display:grid;grid-template-columns:1fr;gap:8px}
+.fix .b,.fix .a{border-radius:12px;padding:10px 12px;font-size:14px}
+.fix .b{background:#fbf1ed;color:#6d3a2b}
+.fix .a{background:#eef5ee;color:#234a36}
+.fix .b small,.fix .a small{display:block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px;opacity:.75}
+.closing-note{margin-top:26px;border:1.5px solid var(--forest);border-radius:22px;padding:24px 22px;background:var(--card)}
+.closing-note p{margin:0;font-family:var(--serif);font-size:clamp(20px,5vw,26px);line-height:1.35;color:var(--forest)}
+
+/* FINAL REVEAL */
+.reveal{margin-top:70px;padding:70px 0 80px;background:radial-gradient(110% 80% at 50% 0%,#34594a 0%,var(--forest) 50%,#142820 100%);color:#f7f1e6;position:relative;overflow:hidden}
+.reveal-card{position:relative;max-width:720px;margin:0 auto;text-align:center;padding:40px 24px 36px;border-radius:28px;background:rgba(255,255,255,.05);border:1px solid rgba(243,201,138,.35);box-shadow:0 30px 70px -30px rgba(0,0,0,.6)}
+.reveal-card::before{content:"“";position:absolute;top:-64px;left:50%;transform:translateX(-50%);font-family:var(--serif);font-size:110px;line-height:1;color:#f3c98a;opacity:.9;background:var(--forest);padding:0 14px;border-radius:50%}
+.reveal-card p{font-family:var(--serif);font-weight:400;font-size:clamp(24px,6.2vw,36px);line-height:1.35;margin:22px 0 22px}
+.reveal-card p em{font-style:italic;color:#f3c98a}
+.reveal-card .sig{font-family:var(--serif);font-style:italic;font-size:26px;color:#f3c98a}
+.reveal-card .heart{display:block;margin-top:14px;font-size:22px}
+footer{background:#142820;color:#9fb0a6;text-align:center;font-size:12.5px;padding:0 18px 34px}
+
+.fade{opacity:0;transform:translateY(16px);transition:opacity .6s ease, transform .6s ease}
+.fade.in{opacity:1;transform:none}
+
+@media (min-width:760px){
+  .grid2{grid-template-columns:1fr 380px;gap:40px}
+  .grid2.flip{grid-template-columns:380px 1fr}
+  .adv-grid{grid-template-columns:repeat(3,1fr)}
+  .channels{grid-template-columns:repeat(2,1fr)}
+  .channels .ch:last-child{grid-column:span 2}
+  .ba{grid-template-columns:1fr 1fr}
+  .fix .row{grid-template-columns:1fr 1fr}
+  .alerts{grid-template-columns:1fr 1fr}
+  section.block{padding-top:80px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.fade{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="topbar">
+      <div class="brand"><span class="mark">HV</span> High Valley Developmental</div>
+      <span>Boise &amp; Nampa</span>
+    </div>
+    <span class="eyebrow">A note from Garth</span>
+    <h1>Hey Shaun —<br><em>here are the things I want to do for you.</em></h1>
+    <p class="lead">I put this together so you can see what I want to knock out for High Valley Developmental. We'll clean up and rebuild the whole online setup, then hand it right back over to you and Vickie.</p>
+    <div class="hero-sign">Tap through each one. They're real previews, so go ahead and play with them.</div>
+
+    <div class="adv">
+      <h3>You've got something most Boise care jobs can't offer.</h3>
+      <p>Most direct care jobs around here come with nights, weekends, or rotating shifts. Yours doesn't, and that's the first thing a good applicant should see everywhere.</p>
+      <div class="adv-grid">
+        <div class="adv-item"><div class="ic">$</div><div><strong>$18+/hr to start</strong><span>Right at the top of what local care jobs pay.</span></div></div>
+        <div class="adv-item"><div class="ic">☀</div><div><strong>Monday–Friday, daytime only</strong><span>7:30 to 4:30. Home every evening.</span></div></div>
+        <div class="adv-item"><div class="ic">✓</div><div><strong>No weekends. No holidays. No shift work.</strong><span>Huge for parents, students, and anyone who wants their life back.</span></div></div>
+      </div>
+    </div>
+
+    <nav class="toc" aria-label="What's on this page">
+      <a href="#apply">1 · 60-second apply page</a>
+      <a href="#textback">2 · Missed-call text-back</a>
+      <a href="#post">3 · Job post + phone video</a>
+      <a href="#where">4 · Where caregivers look</a>
+      <a href="#cleanup">5 · Web presence cleanup</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+
+<!-- 1 APPLY -->
+<section class="block" id="apply">
+  <div class="wrap">
+    <div class="sec-head fade">
+      <span class="sec-num">One</span>
+      <h2>A 60-second apply page that works on a phone</h2>
+      <p>Right now, someone who wants to work for you has to download a two-page Word file, fill it out, and email it. On a phone, most people just give up.</p>
+    </div>
+    <div class="grid2 flip">
+      <div class="phone-stage fade">
+        <div class="phone" aria-label="Interactive demo of the mobile apply page">
+          <div class="screen">
+            <div class="island"></div>
+            <div class="statusbar"><span>9:41</span><span class="r"><svg width="17" height="11" viewBox="0 0 17 11"><rect x="0" y="7" width="3" height="4" rx="0.7" fill="#111"/><rect x="4.5" y="5" width="3" height="6" rx="0.7" fill="#111"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.7" fill="#111"/><rect x="13.5" y="0" width="3" height="11" rx="0.7" fill="#111"/></svg><svg width="24" height="11" viewBox="0 0 24 11"><rect x="0.5" y="0.5" width="20" height="10" rx="3" fill="none" stroke="#111" stroke-opacity=".4"/><rect x="2" y="2" width="15" height="7" rx="1.6" fill="#111"/><path d="M22 3.8v3.4c.8-.3 1.3-1 1.3-1.7S22.8 4.1 22 3.8z" fill="#111" fill-opacity=".5"/></svg></span></div>
+            <div class="app" id="applyApp">
+              <div class="app-head"><span class="mark">HV</span><div><b>High Valley Developmental</b><small>Boise &amp; Nampa, Idaho</small></div></div>
+              <form id="applyForm" novalidate>
+                <h4>Join our team</h4>
+                <p class="sub">Takes about a minute. We'll reach out fast.</p>
+                <div class="perks"><span class="a">$18+/hr</span><span>Mon–Fri · 7:30–4:30</span><span>No weekends or holidays</span></div>
+                <button type="button" class="btn btn-ghost" id="sampleBtn">✨ Test Sample Applicant</button>
+                <div class="fld"><label for="fName">Your name</label><input id="fName" type="text" autocomplete="off" placeholder="First and last name"></div>
+                <div class="fld"><label for="fPhone">Best phone number</label><input id="fPhone" type="tel" inputmode="tel" autocomplete="off" placeholder="(208) 555-0123"></div>
+                <div class="fld"><label>Where do you want to work?</label>
+                  <div class="seg" data-group="loc"><button type="button" data-v="Boise">Boise</button><button type="button" data-v="Nampa">Nampa</button></div></div>
+                <div class="fld"><label>Valid driver's license?</label>
+                  <div class="seg" data-group="lic"><button type="button" data-v="Yes">Yes</button><button type="button" data-v="No">No</button></div></div>
+                <div class="fld"><label>CPR certified?</label>
+                  <div class="seg three" data-group="cpr"><button type="button" data-v="Certified">Certified</button><button type="button" data-v="Willing to get certified">Willing to get certified</button><button type="button" data-v="Not yet">Not yet</button></div></div>
+                <div class="fld"><label for="fDate">Earliest start date</label><input id="fDate" type="date"></div>
+                <p class="err" id="applyErr">Just add a name and phone number, or tap "Test Sample Applicant."</p>
+                <button type="submit" class="btn btn-primary">Submit application</button>
+                <p class="fine">Demo only. Nothing is sent anywhere.</p>
+              </form>
+              <div class="success" id="applySuccess">
+                <div class="chk">✓</div>
+                <h4>Got it, <span id="sName">thanks</span>!</h4>
+                <p>Thanks for applying to High Valley Developmental. We'll be in touch shortly to set up a time to talk.</p>
+                <div class="mini-alert"><small>Sent instantly to Shaun &amp; Vickie</small><div>📱 Text alert &nbsp;·&nbsp; ✉️ Email alert</div></div>
+                <button type="button" class="linkbtn" id="resetApply">Try it again</button>
+              </div>
+            </div>
+            <div class="homebar"></div>
+          </div>
+        </div>
+        <div class="phone-cap">Go ahead, fill it out or tap “Test Sample Applicant.”</div>
+      </div>
+
+      <div class="fade">
+        <div class="panel">
+          <h3>What's costing you applicants today</h3>
+          <div class="issue"><div class="x">✕</div><div>The <a href="https://hvdservice.com/employee-application" target="_blank" rel="noopener">Employee Application page</a> only offers a <strong>2-page Word .docx download</strong>. Phones don't handle Word files well, so a lot of people bail right there.</div></div>
+          <div class="issue"><div class="x">✕</div><div>Applicants then have to <strong>email it to a Gmail address</strong>. That's three extra steps before you ever hear from them.</div></div>
+          <div class="issue"><div class="x">✕</div><div>The application lists the Boise number as <span class="bad">208-424-3138</span>. Your real Boise line is <span class="good-txt">208-424-3183</span>.</div></div>
+          <div class="issue"><div class="x">✕</div><div>Nothing on the page mentions <strong>pay or the weekday schedule</strong>, which is your best selling point.</div></div>
+        </div>
+        <div class="panel" style="margin-top:16px">
+          <h3>What we'd put in its place</h3>
+          <div class="issue good"><div class="x">✓</div><div>A short phone form: name, phone, Boise or Nampa, license, CPR, start date. <strong>About 60 seconds.</strong></div></div>
+          <div class="issue good"><div class="x">✓</div><div>The moment someone hits Submit, <strong>you and Vickie get a text and an email</strong> with their info.</div></div>
+          <div class="issue good"><div class="x">✓</div><div>The full 2-page paperwork stays, just <strong>moved to after the interview</strong>, once you both know it's a fit.</div></div>
+        </div>
+
+        <div class="alerts idle" id="alerts" aria-live="polite">
+          <div class="alert-card">
+            <div class="hd"><span class="dot"></span>📱 Text to Vickie &amp; Shaun</div>
+            <div class="bd" id="smsAlert"><span class="placeholder">Submit the demo form to see the text you'd get.</span></div>
+          </div>
+          <div class="alert-card">
+            <div class="hd"><span class="dot"></span>✉️ Email to Vickie &amp; Shaun</div>
+            <div class="bd" id="mailAlert"><span class="placeholder">Submit the demo form to see the email you'd get.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 2 TEXT BACK -->
+<section class="block" id="textback">
+  <div class="wrap">
+    <div class="sec-head fade">
+      <span class="sec-num">Two</span>
+      <h2>Missed-call text-back on 208-424-3183</h2>
+      <p>When your staff are busy with participants, calls get missed. Instead of that person moving on to the next job, they get a friendly text within seconds with the apply link.</p>
+    </div>
+    <div class="grid2">
+      <div class="fade">
+        <div class="panel">
+          <h3>Try it from the applicant's side</h3>
+          <p>Tap a button and watch what lands on their phone.</p>
+          <div class="issue good"><div class="x">✓</div><div><strong>Someone calls while staff are busy:</strong> if nobody picks up, they automatically get a text with the apply link.</div></div>
+          <div class="issue good"><div class="x">✓</div><div><strong>Someone texts JOB:</strong> they get the same quick reply with the link and your schedule.</div></div>
+          <div class="issue good"><div class="x">✓</div><div>Your regular calls and texts still come through like normal. This just catches the ones that would have slipped away.</div></div>
+          <div class="note">Your phone number stays the same. Nothing changes for families who call you.</div>
+        </div>
+      </div>
+      <div class="phone-stage fade">
+        <div class="demo-btns">
+          <button type="button" class="btn" id="btnMissed">📞 Someone Calls While Staff Are Busy</button>
+          <button type="button" class="btn alt" id="btnJob">💬 Someone Texts JOB</button>
+        </div>
+        <div class="phone" aria-label="Interactive text message demo">
+          <div class="screen">
+            <div class="island"></div>
+            <div class="statusbar"><span>9:41</span><span class="r"><svg width="17" height="11" viewBox="0 0 17 11"><rect x="0" y="7" width="3" height="4" rx="0.7" fill="#111"/><rect x="4.5" y="5" width="3" height="6" rx="0.7" fill="#111"/><rect x="9" y="2.5" width="3" height="8.5" rx="0.7" fill="#111"/><rect x="13.5" y="0" width="3" height="11" rx="0.7" fill="#111"/></svg><svg width="24" height="11" viewBox="0 0 24 11"><rect x="0.5" y="0.5" width="20" height="10" rx="3" fill="none" stroke="#111" stroke-opacity=".4"/><rect x="2" y="2" width="15" height="7" rx="1.6" fill="#111"/><path d="M22 3.8v3.4c.8-.3 1.3-1 1.3-1.7S22.8 4.1 22 3.8z" fill="#111" fill-opacity=".5"/></svg></span></div>
+            <div class="msgs">
+              <div class="msg-head"><span class="back">‹</span><div class="avatar">HV</div><b>High Valley Developmental</b></div>
+              <div class="thread" id="thread"><div class="empty-thread">Tap a button above to see the automatic reply.</div></div>
+              <div class="composer"><span class="plus">+</span><span class="box">Text Message</span></div>
+            </div>
+            <div class="homebar"></div>
+          </div>
+        </div>
+        <div class="phone-cap">Shown as the applicant would see it.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 3 POST -->
+<section class="block" id="post">
+  <div class="wrap">
+    <div class="sec-head fade">
+      <span class="sec-num">Three</span>
+      <div class="tag-sugg">Just a suggestion for you &amp; Vickie</div>
+      <h2>A job post in your own voice, plus a quick phone video</h2>
+      <p>People respond to real people. A post that sounds like you, with the schedule up top and a link they can tap, will pull in a lot more of the right folks.</p>
+    </div>
+    <div class="grid2">
+      <div class="fade">
+        <div class="post-card">
+          <div class="post-top"><div class="avatar">SH</div><div><b>Shaun Horn</b><small>High Valley Developmental · Boise &amp; Nampa</small></div></div>
+          <div class="post-body" id="postText">We're hiring at High Valley Developmental! 🌲
+
+If you've been looking for care work that lets you be home in the evenings and have your weekends, this might be the one.
+
+✅ Monday–Friday, daytime only (7:30–4:30)
+✅ No weekends, no holidays, no shift work
+✅ Starting at $18+/hr
+✅ No experience? We'll train you.
+
+Our team supports adults with disabilities in Boise and Nampa, and our staff stick around because it's a good place to work. If that sounds like you, apply in about a minute here:
+<span class="lnk">[your 60-second apply link]</span>
+
+Or call us at 208-424-3183. Please share this with anyone you think would be great at it!</div>
+          <div class="post-actions">
+            <button type="button" class="btn copy" id="copyBtn">Copy Post Text</button>
+            <span class="copied" id="copiedMsg">Copied ✓</span>
+          </div>
+        </div>
+        <div class="note">Swap in the real apply link once the new page is live. Use it however you like, or change the wording so it sounds like you.</div>
+      </div>
+      <div class="fade">
+        <div class="panel">
+          <h3>A 30–60 second phone video</h3>
+          <p>Shot on your phone, by you or Vickie, talking to the camera. No polish needed. Real is better.</p>
+          <ol class="beats">
+            <li><div><strong>Who you are</strong><span>"Hey, I'm Shaun with High Valley Developmental here in Boise."</span><em>About 5–10 seconds</em></div></li>
+            <li><div><strong>Why people love working here</strong><span>The team, the participants, and how long people stay.</span><em>About 10–15 seconds</em></div></li>
+            <li><div><strong>The schedule and the pay</strong><span>"Monday through Friday, daytime only. No weekends, no holidays. Starting at $18 an hour, and we'll train you."</span><em>About 10–15 seconds</em></div></li>
+            <li><div><strong>How to apply</strong><span>"Tap the link and it takes about a minute." Or call 208-424-3183.</span><em>About 5–10 seconds</em></div></li>
+          </ol>
+          <div class="note">Quick reminder: keep participants' faces out of the shot unless their families have agreed.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 4 WHERE -->
+<section class="block" id="where">
+  <div class="wrap">
+    <div class="sec-head fade">
+      <span class="sec-num">Four</span>
+      <h2>Where Boise &amp; Treasure Valley caregivers actually look</h2>
+      <p>Once the apply page is ready, here's where I'd put the job so the right people find it.</p>
+    </div>
+    <div class="channels fade">
+      <div class="ch"><span class="n">01</span><h3>Indeed</h3><p>The biggest job site around, and where most people start a search for care work. Put $18+/hr and "Monday–Friday, daytime only" right in the title so it stands out in the list.</p><div class="links"><a class="ext" href="https://www.indeed.com/hire/post-job" target="_blank" rel="noopener">Post a job on Indeed</a></div></div>
+      <div class="ch"><span class="n">02</span><h3>Boise State &amp; CWI students (Handshake)</h3><p>Both schools use Handshake for student and alumni jobs. You already have a Handshake employer profile, so one posting can reach students at both campuses. Weekday daytime hours fit class schedules well.</p><div class="links"><a class="ext" href="https://app.joinhandshake.com/employers/high-valley-developmental-llc-379230" target="_blank" rel="noopener">Your Handshake profile</a><a class="ext" href="https://www.boisestate.edu/career/employers/handshake-employers/" target="_blank" rel="noopener">Boise State employers</a><a class="ext" href="https://cwi.edu/academic-resources/student-alumni-job-connections" target="_blank" rel="noopener">CWI Handshake</a></div></div>
+      <div class="ch"><span class="n">03</span><h3>IdahoWorks</h3><p>The State of Idaho's job board, run by the Idaho Department of Labor. Job seekers across the Treasure Valley use it, and employers can post openings there.</p><div class="links"><a class="ext" href="https://idahoworks.gov/" target="_blank" rel="noopener">idahoworks.gov</a></div></div>
+      <div class="ch"><span class="n">04</span><h3>Local Facebook job groups</h3><p>Treasure Valley hiring groups where local jobs get shared and passed around. Your rewritten post, with the apply link, fits right in. Facebook may ask you to log in to view them.</p><div class="links"><a class="ext" href="https://www.facebook.com/groups/208jobshelpwanted/" target="_blank" rel="noopener">208 Jobs/Help Wanted</a><a class="ext" href="https://www.facebook.com/groups/448851781976260/" target="_blank" rel="noopener">Treasure Valley Jobs</a></div></div>
+      <div class="ch"><span class="n">05</span><h3>Your own staff</h3><p>The people who already love working for you know other good people. A simple referral push, like a thank-you bonus for anyone they bring in who stays 90 days, can be your best source of hires. Your call on the amount.</p></div>
+    </div>
+    <div class="callout fade"><div class="ic">🤝</div><p>If you need help getting any of these set up, let me know. I'll knock them out with you.</p></div>
+  </div>
+</section>
+
+<!-- 5 CLEANUP -->
+<section class="block" id="cleanup">
+  <div class="wrap">
+    <div class="sec-head fade">
+      <span class="sec-num">Five</span>
+      <h2>Full website redesign + Google Business Profile management</h2>
+      <p>Beyond hiring, a few small things online make High Valley look less sharp than it really is. Here's the before and after.</p>
+    </div>
+
+    <div class="pillars fade">
+      <div class="pillar"><span class="pk">Taking this over for you</span><h3>Full Website Redesign</h3><p>A fresh, modern hvdservice.com that looks as good as the care you give, built for phones first.</p><ul><li>New homepage with tap-to-call and the 60-second apply page built in</li><li>Correct Boise number, 208-424-3183, everywhere</li><li>About page typos cleaned up and your story updated for you and Vickie</li><li>Clear pages for families, services, and people who want to work with you</li></ul></div>
+      <div class="pillar"><span class="pk">Setting this up and managing it</span><h3>Google Business Profile Management</h3><p>So when families or job seekers look up High Valley on Google or Maps, everything they see is right.</p><ul><li>Claiming and verifying both the Boise and Nampa profiles</li><li>Fixing hours, phone numbers, and categories on both</li><li>Keeping photos and updates fresh</li><li>Managing a gentle, genuine review push with happy families</li></ul></div>
+    </div>
+
+    <div class="fade">
+      <div class="toggle" id="baToggle" role="tablist" aria-label="Current site vs refreshed site">
+        <span class="pill"></span>
+        <button type="button" class="on" data-mode="before" role="tab" aria-selected="true">Current Site</button>
+        <button type="button" data-mode="after" role="tab" aria-selected="false">Refreshed Site</button>
+      </div>
+
+      <div class="ba" id="baViews">
+        <div class="site" data-view="before">
+          <div class="site-label before"><span>Current site</span><span>hvdservice.com</span></div>
+          <div class="sitebar"><i></i><i></i><i></i><span class="url">hvdservice.com</span></div>
+          <div class="mock m-before">
+            <div class="nav"><b>HVD</b><span>Home · Services · Employee Application · About Us · FAQ</span></div>
+            <div class="hero-m"><h4>Doing What We Love, Loving What We Do</h4><p>It is our honor to be serving the community by delivering care and support to persons who live with disabilities.</p></div>
+            <div class="body-m">
+              <p><strong>Apply:</strong> Employee Application 2024 (.docx) Download, then email it to a Gmail address.</p>
+              <p><strong>Boise phone on application:</strong> <span class="flag">208-424-3138</span></p>
+              <p><strong>About page:</strong> "<span class="flag">WOrds From the families</span> we serve" · "the <span class="flag">high moral</span> the staff has" · "above and beyond what they are <span class="flag">suppose to do</span>"</p>
+              <p><strong>Hours:</strong> website says 9–4. MapQuest says <span class="flag">9–6</span>.</p>
+              <p><strong>Reviews:</strong> 3.7 ★ from 10 reviews.</p>
+            </div>
+          </div>
+        </div>
+        <div class="site" data-view="after">
+          <div class="site-label after"><span>Refreshed site</span><span>Preview</span></div>
+          <div class="sitebar"><i></i><i></i><i></i><span class="url">hvdservice.com</span></div>
+          <div class="mock m-after">
+            <div class="nav"><b>High Valley Developmental</b><span>Services · About · Careers · Contact</span></div>
+            <div class="hero-m"><small>Boise &amp; Nampa · Since 2001</small><h4>Care that helps adults with disabilities thrive.</h4><p>Developmental therapy and adult day health from a team families have trusted for over 20 years.</p>
+              <div class="cta-row"><a class="call" href="tel:2084243183">📞 Call Boise · 208-424-3183</a><span class="apply">Now Hiring · Apply in 60 sec</span></div></div>
+            <div class="body-m">
+              <p><strong>Apply:</strong> quick phone form. Shaun &amp; Vickie get a text and email right away.</p>
+              <p><strong>About page:</strong> typos cleaned up, and your story as the current owners, Shaun &amp; Vickie.</p>
+              <p><strong>Hours:</strong> the same correct hours on the website, Google, and every directory.</p>
+              <p><strong>Reviews:</strong> <span class="stars">★★★★★</span> Google profile claimed, with fresh reviews from happy families.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="fixes fade">
+      <div class="fix"><h4>📞 Phone number &amp; tap-to-call</h4><div class="row"><div class="b"><small>Now</small>The application lists Boise as 208-424-3138, and the homepage doesn't give a quick way to call.</div><div class="a"><small>After</small>Correct Boise number, 208-424-3183, everywhere, with a tap-to-call button on the homepage.</div></div></div>
+      <div class="fix"><h4>✍️ About page &amp; owner story</h4><div class="row"><div class="b"><small>Now</small>"WOrds From the families," "high moral," and "suppose to do." The story still centers on the founders from 2001.</div><div class="a"><small>After</small>Typos fixed, and the story updated to include you and Vickie as the owners today.</div></div></div>
+      <div class="fix"><h4>🕘 Hours across directories</h4><div class="row"><div class="b"><small>Now</small>Your FAQ says Monday–Friday 9–4. MapQuest lists Boise as 9–6, and Birdeye lists Nampa as 8–3.</div><div class="a"><small>After</small>One correct set of hours for Boise and Nampa, matched everywhere people look you up.</div></div></div>
+      <div class="fix"><h4>⭐ Google profile &amp; reviews</h4><div class="row"><div class="b"><small>Now</small>Sitting at 3.7 stars from 10 reviews, with two harsh older ones pulling the average down.</div><div class="a"><small>After</small>Google Business Profile claimed, plus a gentle, genuine ask to happy families to share their experience.</div></div></div>
+    </div>
+
+    <div class="closing-note fade"><p>We'll build and clean up the whole online setup for High Valley Developmental, and hand every login and page right back over to you once it's done.</p></div>
+  </div>
+</section>
+
+</main>
+
+<section class="reveal" id="from-garth">
+  <div class="wrap">
+    <div class="reveal-card fade">
+      <p>I'm going to do all of this for you <em>for free</em> because I love you, bro. This is what I do now — and please let me do it. It'll help me get my footprint in Boise.</p>
+      <div class="sig">— Garth</div>
+      <span class="heart">❤️</span>
+    </div>
+  </div>
+</section>
+<footer>Made for Shaun &amp; Vickie · High Valley Developmental</footer>
+
+<script>
+(function(){
+  // fade-in
+  var io = ('IntersectionObserver' in window) ? new IntersectionObserver(function(es){
+    es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target);} });
+  },{threshold:.12}) : null;
+  document.querySelectorAll('.fade').forEach(function(el){ if(io){ io.observe(el);} else { el.classList.add('in'); } });
+
+  function esc(s){ return String(s).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+
+  // ---- Apply demo ----
+  var picks = {loc:'', lic:'', cpr:''};
+  document.querySelectorAll('.seg').forEach(function(seg){
+    seg.addEventListener('click', function(ev){
+      var b = ev.target.closest('button'); if(!b) return;
+      seg.querySelectorAll('button').forEach(function(x){ x.classList.remove('on'); });
+      b.classList.add('on');
+      picks[seg.getAttribute('data-group')] = b.getAttribute('data-v');
+    });
+  });
+  var fName = document.getElementById('fName'), fPhone = document.getElementById('fPhone'), fDate = document.getElementById('fDate');
+  function setSeg(group, val){
+    var seg = document.querySelector('.seg[data-group="'+group+'"]');
+    seg.querySelectorAll('button').forEach(function(x){ x.classList.toggle('on', x.getAttribute('data-v') === val); });
+    picks[group] = val;
+  }
+  function isoInDays(n){ var d = new Date(); d.setDate(d.getDate()+n); return d.toISOString().slice(0,10); }
+  document.getElementById('sampleBtn').addEventListener('click', function(){
+    fName.value = 'Jordan M.'; fPhone.value = '(208) 555-0147'; fDate.value = isoInDays(10);
+    setSeg('loc','Boise'); setSeg('lic','Yes'); setSeg('cpr','Willing to get certified');
+    document.getElementById('applyErr').style.display = 'none';
+  });
+  function prettyDate(v){ if(!v) return 'Flexible'; var p = v.split('-'); var d = new Date(+p[0], +p[1]-1, +p[2]); return d.toLocaleDateString('en-US',{month:'short', day:'numeric', year:'numeric'}); }
+  var form = document.getElementById('applyForm'), success = document.getElementById('applySuccess'), alerts = document.getElementById('alerts');
+  form.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    var name = fName.value.trim(), phone = fPhone.value.trim();
+    if(!name || !phone){ document.getElementById('applyErr').style.display = 'block'; return; }
+    document.getElementById('applyErr').style.display = 'none';
+    var data = { name:name, phone:phone, loc:picks.loc || 'Either', lic:picks.lic || 'Not answered', cpr:picks.cpr || 'Not answered', date:prettyDate(fDate.value) };
+    var t = new Date().toLocaleTimeString('en-US',{hour:'numeric', minute:'2-digit'});
+    document.getElementById('smsAlert').innerHTML = '<div class="sms-bubble">New applicant for High Valley: <b>' + esc(data.name) + '</b> · ' + esc(data.phone) + ' · ' + esc(data.loc) + ' · License: ' + esc(data.lic) + ' · CPR: ' + esc(data.cpr) + ' · Can start: ' + esc(data.date) + '</div><div style="font-size:12px;color:#8a8275;margin-top:6px">Delivered ' + esc(t) + '</div>';
+    document.getElementById('mailAlert').innerHTML = '<div class="mail-subj">New application: ' + esc(data.name) + ' (' + esc(data.loc) + ')</div><dl class="kv"><dt>Name</dt><dd>' + esc(data.name) + '</dd><dt>Phone</dt><dd>' + esc(data.phone) + '</dd><dt>Location</dt><dd>' + esc(data.loc) + '</dd><dt>Driver\'s license</dt><dd>' + esc(data.lic) + '</dd><dt>CPR</dt><dd>' + esc(data.cpr) + '</dd><dt>Earliest start</dt><dd>' + esc(data.date) + '</dd></dl><div style="font-size:12px;color:#8a8275;margin-top:8px">Received ' + esc(t) + ' · Reply or call them back when you\'re ready.</div>';
+    alerts.classList.remove('idle'); alerts.classList.add('live');
+    document.getElementById('sName').textContent = data.name.split(' ')[0];
+    form.style.display = 'none'; success.style.display = 'block';
+    document.getElementById('applyApp').scrollTop = 0;
+  });
+  document.getElementById('resetApply').addEventListener('click', function(){
+    form.reset(); ['loc','lic','cpr'].forEach(function(g){ setSeg(g,''); });
+    success.style.display = 'none'; form.style.display = 'block';
+    alerts.classList.add('idle'); alerts.classList.remove('live');
+    document.getElementById('smsAlert').innerHTML = '<span class="placeholder">Submit the demo form to see the text you\'d get.</span>';
+    document.getElementById('mailAlert').innerHTML = '<span class="placeholder">Submit the demo form to see the email you\'d get.</span>';
+  });
+
+  // ---- Text-back demo ----
+  var thread = document.getElementById('thread'), timers = [], runId = 0;
+  var btnMissed = document.getElementById('btnMissed'), btnJob = document.getElementById('btnJob');
+  function later(fn, ms, id){ timers.push(setTimeout(function(){ if(id === runId) fn(); }, ms)); }
+  function add(html, cls){ var d = document.createElement('div'); d.className = cls; d.innerHTML = html; thread.appendChild(d); thread.scrollTop = thread.scrollHeight; return d; }
+  var reply = 'Hi there! Sorry we missed you, our team is with participants right now. Thanks for your interest in working at High Valley Developmental 🌲<br><br>✅ Mon–Fri, daytime only (7:30–4:30)<br>✅ No weekends or holidays<br>✅ $18+/hr, and we\'ll train you<br><br>Apply in about 60 seconds here: <a href="#apply">Apply link</a><br><br>We\'ll follow up with you soon!';
+  var replyJob = 'Hi! Thanks for reaching out about jobs at High Valley Developmental 🌲<br><br>✅ Mon–Fri, daytime only (7:30–4:30)<br>✅ No weekends or holidays<br>✅ $18+/hr, and we\'ll train you<br><br>Apply in about 60 seconds here: <a href="#apply">Apply link</a><br><br>We\'ll follow up with you soon!';
+  function run(kind){
+    runId++; var id = runId; timers.forEach(clearTimeout); timers = [];
+    thread.innerHTML = '';
+    btnMissed.classList.toggle('on', kind === 'missed'); btnJob.classList.toggle('on', kind === 'job');
+    add('<b>Today</b> 9:41 AM', 'ts');
+    if(kind === 'missed'){
+      add('<span class="ci">↙</span><span><b>Missed call</b><br>High Valley was busy with participants</span>', 'callrow');
+      later(function(){ add('<i></i><i></i><i></i>', 'typing'); thread.scrollTop = thread.scrollHeight; }, 900, id);
+      later(function(){ var t = thread.querySelector('.typing'); if(t) t.remove(); add(reply, 'bub them'); }, 2400, id);
+    } else {
+      add('JOB', 'bub me'); add('Delivered', 'delivered');
+      later(function(){ add('<i></i><i></i><i></i>', 'typing'); thread.scrollTop = thread.scrollHeight; }, 1000, id);
+      later(function(){ var t = thread.querySelector('.typing'); if(t) t.remove(); add(replyJob, 'bub them'); }, 2400, id);
+    }
+    later(function(){ add('Sent automatically · a few seconds later', 'ts'); }, 2700, id);
+  }
+  btnMissed.addEventListener('click', function(){ run('missed'); });
+  btnJob.addEventListener('click', function(){ run('job'); });
+
+  // ---- Copy post ----
+  var copyBtn = document.getElementById('copyBtn'), copied = document.getElementById('copiedMsg');
+  copyBtn.addEventListener('click', function(){
+    var text = document.getElementById('postText').innerText.replace(/\n{3,}/g, '\n\n').trim();
+    function done(){ copied.classList.add('show'); setTimeout(function(){ copied.classList.remove('show'); }, 2200); }
+    function fallback(){ var ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); try{ document.execCommand('copy'); }catch(e){} document.body.removeChild(ta); done(); }
+    if(navigator.clipboard && navigator.clipboard.writeText){ navigator.clipboard.writeText(text).then(done, fallback); } else { fallback(); }
+  });
+
+  // ---- Before / after toggle ----
+  var tog = document.getElementById('baToggle');
+  var views = document.querySelectorAll('#baViews .site');
+  function setMode(mode){
+    tog.classList.toggle('after', mode === 'after');
+    tog.querySelectorAll('button').forEach(function(b){ var on = b.getAttribute('data-mode') === mode; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+    if(window.matchMedia('(max-width:759px)').matches){
+      views.forEach(function(v){ v.style.display = v.getAttribute('data-view') === mode ? '' : 'none'; });
+    } else {
+      views.forEach(function(v){ v.style.display = ''; v.style.outline = v.getAttribute('data-view') === mode ? '3px solid #e3a23a' : 'none'; v.style.outlineOffset = '3px'; });
+    }
+  }
+  tog.addEventListener('click', function(ev){ var b = ev.target.closest('button'); if(b) setMode(b.getAttribute('data-mode')); });
+  window.addEventListener('resize', function(){ setMode(tog.classList.contains('after') ? 'after' : 'before'); });
+  setMode('before');
+})();
+</script>
+</body>
+</html>
